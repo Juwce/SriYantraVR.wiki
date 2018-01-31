@@ -53,7 +53,7 @@ These scripts mimic Unity's [VR Samples](https://assetstore.unity.com/packages/e
 These scripts contain the various texture modification tools (fading in and out, flood filling, etc.) used to create parts of the meditation animation.
 
 ### YantraScripts folder
-Contains everything related to the animation system.
+Contains everything related to the animation system.  
 `YantraAnimator.cs` - plays frames one by one  
 `YantraFrames.cs` - frame classes played by the animator  
 `YantraFrameLoader.cs` - frame creation is done here  
