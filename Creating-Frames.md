@@ -1,1 +1,1 @@
-This page is intended to familiar developers with the creation process for YantraFrames. You will want to be familiar with the project (including the project breakdown on the wiki home page) first.
+This page is intended to familiar developers with the creation process for YantraFrames. You will want to be familiar with the project (including the project breakdown on the wiki [home page](https://github.com/Juwce/SriYantraVR/wiki)) first.
