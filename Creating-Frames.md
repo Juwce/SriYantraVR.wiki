@@ -5,19 +5,25 @@ This guide is intended to be a high level overview, for technical implementation
 You will want to be familiar with the project (including the project breakdown on the wiki [home page](https://github.com/Juwce/SriYantraVR/wiki)) first.
 
 ## Mass Production
-The entire Sri Yantra meditation animation contains over 100+ individual frames. In order to make this many frames less tedious, I created a few methods of streamlining the frame creation process. Here are the techniques I used (I'm sure they could be improved upon):
+The entire Sri Yantra meditation animation contains over 100+ individual frames. In order to make this many frames less tedious, I created a few methods of streamlining the frame creation process. If you would like to use/build upon them, here are the techniques I used (I'm sure they could be improved upon):
 
 ### MarkerFrame creation
 I created a load-from-file system for Marker frames (load function in `YantraFrameLoader.cs`). The file format I used is a csv, with columns 1-3 representing:  
+
 `| timestamp | X position | Y position |`   
+
 To populate this file, I would move the marker in edit mode until it was in the proper position, and log that position in the file.
 
 ### FillFrame creation
 FillFrames also have a load-from-file system (also in `YantraFrameLoader.cs`). The file format I used is a csv, with columns 1-3 representing:  
+
 `| timestamp | U coordinate | V coordinate |`   
+
 To populate this file, I used the `FillOnClick` script (part of Utilities in the scene) to log UV coordinates to a file and confirm the flood fill works properly at that position.  
 
 `FillOnClick` simply raycasts to where the mouse is pointing in the Game view in Unity, performs the FloodFill algorithm at that place, and logs optionally logs the UV coordinates the fill started from to a file.
 
 ### TextureFrame creation
-For this I used Photoshop. Any other photo editing tool with layer management should work just as well. I would use the Sri Yantra as one layer, edit a separate layer to get the desired effect, and export the edited layer. Pro tip: To export a layer without Photoshop automatically cropping/trimming empty space, use File->Export->Layers to Files, and turn 'Trim Layers' off (as of Photoshop CC 2018). I'm not a photoshop expert so forgive me if these instructions are confusing.
+To create the textures I used Photoshop. Any other photo editing tool with layer management should work just as well. I would use the Sri Yantra as one layer, edit a separate layer to get the desired effect, and export the edited layer. I'm not a photoshop expert so forgive me if these instructions are confusing.
+
+_Pro tip: To export a layer without Photoshop automatically cropping/trimming empty space, use File->Export->Layers to Files, and turn 'Trim Layers' off (as of Photoshop CC 2018)._
