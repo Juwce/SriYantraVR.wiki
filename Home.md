@@ -1,5 +1,5 @@
 # Overview
-This Wiki aims to familiarize developers with the project and to hopefully explain some of its nuances that are not easily understood from the code/Unity project. This was my first time using Unity (a learning project), so there may be some unconventional design decisions or techniques that I used -- however I did do my best to keep things clean and nicely organized.
+This Wiki aims to familiarize developers with the project and to hopefully explain some of its nuances that are not easily understood from the code/Unity project. This was my first time using Unity (a learning project), so there may be some unconventional design decisions or techniques that I used -- I did do my best however to keep things clean and nicely organized.
 
 # Setup
 The project comes ready to build minus the audio track for the meditation. The animation is timed to the audio track in [this video](https://www.youtube.com/watch?v=_3EoRFDzDoU). You can download the audio for personal use using any YouTube audio downloader such as [this one](http://www.listentoyoutube.com/). You should then add the audio track to the GameObject named _AudioSource_ in the main scene (World -> Sri Yantra -> AudioSource). Once you do that, everything should be ready to go.
