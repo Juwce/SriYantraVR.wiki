@@ -7,7 +7,7 @@ The project comes ready to build minus the audio track for the meditation. The a
 # Creating and Modifying Animations
 Please refer to the [guide](https://github.com/Juwce/SriYantraVR/wiki/Creating-Frames). You will want to be familiar with the project (including the project breakdown below) first.
 
-# Project Breakdown
+# Technical Breakdown
 
 The project is made up of a VR camera system from [Unity's VR Samples](https://assetstore.unity.com/packages/essentials/tutorial-projects/vr-samples-51519), a [Sri Yantra texture](https://i.imgur.com/XZLfDO0.png), and an animation system.
 
