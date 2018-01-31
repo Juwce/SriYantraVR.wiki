@@ -59,7 +59,7 @@ These scripts contain the various texture modification tools (fading in and out,
 
 ### YantraScripts folder
 Contains everything related to the animation system.  
-`YantraAnimator.cs` - plays frames one by one  
+`YantraAnimator.cs` - play, pause, reset the animation, and more 
 `YantraFrames.cs` - frame classes played by the animator  
 `YantraFrameLoader.cs` - frame creation is done here  
 `YantraController.cs`- connects the interface to the animator  
