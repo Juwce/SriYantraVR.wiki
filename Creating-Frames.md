@@ -13,7 +13,7 @@ I created a load-from-file system for Marker frames (load function in `YantraFra
 To populate this file, I would move the marker in edit mode until it was in the proper position, and log that position in the file.
 
 ### FillFrame creation
-FillFrames also have a load-from-file system (also in `YantraFrameLoader.cs`). The file format I used is a csv, with columns 1-3 representing: 
+FillFrames also have a load-from-file system (also in `YantraFrameLoader.cs`). The file format I used is a csv, with columns 1-3 representing:  
 `| timestamp | U coordinate | V coordinate |`   
 To populate this file, I used the `FillOnClick` script (part of Utilities in the scene) to log UV coordinates to a file and confirm the flood fill works properly at that position.  
 
