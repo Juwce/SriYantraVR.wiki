@@ -2,6 +2,9 @@
 
 The project comes ready to build minus the audio track for the meditation. The animation is timed to the audio track in [this video](https://www.youtube.com/watch?v=_3EoRFDzDoU). You can download the audio for personal use using any YouTube audio downloader such as [this one](http://www.listentoyoutube.com/). You should then add the audio track to the GameObject named _AudioSource_ in the main scene (World -> Sri Yantra -> AudioSource). Once you do that, everything should be ready to go.
 
+# Creating and Modifying Animations
+Please refer to the [guide](https://github.com/Juwce/SriYantraVR/wiki/Creating-Frames).
+
 # Project Breakdown
 
 The project is made up of a VR camera system from [Unity's VR Samples](https://assetstore.unity.com/packages/essentials/tutorial-projects/vr-samples-51519), a [Sri Yantra texture](https://i.imgur.com/XZLfDO0.png), and an animation system.
