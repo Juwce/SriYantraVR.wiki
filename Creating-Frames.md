@@ -1,4 +1,4 @@
-This guide is intended to familiar developers with my creation process for YantraFrames.  
+This guide is intended to familiarize developers with my creation process for YantraFrames.  
 
 This guide is intended to be a high level overview, for technical implementation details please see `YantraFrameLoader.cs`.
 
