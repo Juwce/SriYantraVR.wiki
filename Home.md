@@ -1,5 +1,4 @@
-# Wiki Goals
-This Wiki aims to familiarize developers with the project and hopefully explain some of its nuances that aren't immediately apparent from the code/Unity project. This was my first time using Unity (a learning project), so there may be some unconventional design decisions or techniques that I used -- however I did do my best to keep things clean and nicely organized.
+This Wiki aims to familiarize developers with the project and to hopefully explain some of its nuances that are not easily understood from the code/Unity project. This was my first time using Unity (a learning project), so there may be some unconventional design decisions or techniques that I used -- however I did do my best to keep things clean and nicely organized.
 
 # Setup
 
