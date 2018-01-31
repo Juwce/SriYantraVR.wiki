@@ -45,7 +45,7 @@ Meditation audio track.
 ### SriYantra -> Overlay -> Markers  
 Markers used for marker frames (for showing markers on the SriYantra).  
 ### SriYantra -> Overlay -> FillLayer  
-Hold the renderer used by fill frames (for performing flood fill).  
+Holds the renderer used by fill frames (for performing flood fill).  
 
 ## Scripts Overview
 
