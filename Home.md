@@ -33,7 +33,10 @@ Flood fills (i.e. paint bucket tool) a texture starting from specified UV coordi
 ### TextureFrame
 Replace the texture of a renderer with another texture. I commonly use this when flood fill would be too resource intensive (e.g. large area to fill).
 
-[link to example](https://i.imgur.com/7WgmUMS.png) (red is the texture)
+[link to example](https://i.imgur.com/7WgmUMS.png) (red is the texture)  
+
+### EmptyFrame
+Shows nothing. Used when you want to show the scene in its default state (the animation system will hide the last frame shown, then show this one which contains nothing).
 
 ## GameObjects
 ### Sri Yantra  
