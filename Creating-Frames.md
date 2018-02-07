@@ -27,3 +27,10 @@ To populate this file, I used the `FillOnClick` script (part of Utilities in the
 To create the textures I used Photoshop. Any other photo editing tool with layer management should work just as well. I would use the Sri Yantra as one layer, edit a separate layer to get the desired effect, and export the edited layer. I'm not a photoshop expert so forgive me if these instructions are confusing.
 
 _Pro tip: To export a layer without Photoshop automatically cropping/trimming empty space, use File->Export->Layers to Files, and turn 'Trim Layers' off (as of Photoshop CC 2018)._
+
+### Getting the right timestamps, easily
+**A not-so-great method:**  
+At first I made a tool that would log the time into the meditation track when I pressed a button, and I would manually log timestamps each time a new frame was shown. This process worked but was not totally accurate and took a long time.
+
+**A much better method:**  
+Eventually I noticed the meditation seemed to update at fairly constant intervals. I tried logging timestamps by identifying an sequence, logging its start and end time, and then evenly spacing the timestamps of the frames within the sequence (e.g. if there are 6 animation transitions [frames] between times 2:10 and 2:20 in the meditation, then each frame would have the time 2:10, 2:12, 2:14, 2:16, 2:18, 2:20). This method provided very accurate timestamps and thus is the method I ended up using.
