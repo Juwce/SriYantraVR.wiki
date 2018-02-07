@@ -13,7 +13,7 @@ The project is made up of a VR camera system from [Unity's VR Samples](https://a
 
 The animation system is relatively simple. `YantraAnimator.cs` takes `YantraFrames` and plays them one-by-one based on their timestamp. A frame is shown when the supplied audio track reaches the timestamp of the frame. When the a new frame is shown, the previous one is hidden. The meditation is currently made up of the following YantraFrames and GameObjects:
 
-## Frames
+## Frame Types
 
 ### LayeredFrame
 Displays multiple frames at once.  
