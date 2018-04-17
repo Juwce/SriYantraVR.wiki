@@ -5,7 +5,7 @@ This guide is intended to be a high level overview, for technical implementation
 You will want to be familiar with the project (including the project breakdown on the wiki [home page](https://github.com/Juwce/SriYantraVR/wiki)) first.
 
 ## Mass Production
-The entire Sri Yantra meditation animation contains over 100+ individual frames. In order to make creating this many frames less tedious, I created a few techniques for streamlining the frame creation process. If you would like to use/build upon them, here are the techniques I used (I'm sure they could be improved upon):
+The entire Sri Yantra meditation animation contains over 100 individual frames. In order to make creating this many frames less tedious, I created a few techniques for streamlining the frame creation process. If you would like to use/build upon them, here are the techniques I used (I'm sure they could be improved upon):
 
 ### MarkerFrame creation
 I created a load-from-file system for Marker frames (load function in `YantraFrameLoader.cs`). The file format I used is a csv, with columns 1-3 representing:  
